@@ -35,6 +35,12 @@
 </p>
 
 <p align="center">
+	<a href="https://github.com/huizhang557/any-recording">
+		<img src="./assets/readme/pinned-any-recording.svg" width="100%" alt="huizhang557/any-recording project card">
+	</a>
+</p>
+
+<p align="center">
 	<a href="https://github.com/huizhang557/ai-watch">
 		<img src="./assets/readme/pinned-bbdown.svg" width="100%" alt="huizhang557/ai-watch project card">
 	</a>
