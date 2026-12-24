@@ -33,6 +33,7 @@
   ],
   "featured_projects": [
     {"repo": "huizhang557/subvideoplayer", "asset": "pinned-pc-video-player.svg"},
+    {"repo": "huizhang557/any-recording", "asset": "pinned-any-recording.svg"},
     {"repo": "huizhang557/ai-watch", "asset": "pinned-bbdown.svg"}
   ],
   "theme": {
