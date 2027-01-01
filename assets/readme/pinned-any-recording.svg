@@ -6,10 +6,10 @@
   <text class="sans" x="48" y="78" font-size="44" font-weight="700" fill="#F8FAFC">any-recording</text>
   <text class="sans" x="48" y="119" font-size="18" fill="#CBD5E1">随手记是一款以本机存储为主的 Android</text>
   <text class="sans" x="48" y="148" font-size="18" fill="#CBD5E1"> 便签、待办与账单应用。提供便签、文件...</text>
-  <g transform="rotate(-90 560 110)"><circle cx="560" cy="110" r="44" fill="none" stroke="#A78BFA" stroke-width="22" stroke-dasharray="276.46 0.00" stroke-dashoffset="0.00"/></g>
+  <g transform="rotate(-90 560 110)"><circle cx="560" cy="110" r="44" fill="none" stroke="#A78BFA" stroke-width="22" stroke-dasharray="239.95 36.51" stroke-dashoffset="0.00"/><circle cx="560" cy="110" r="44" fill="none" stroke="#60A5FA" stroke-width="22" stroke-dasharray="35.22 241.24" stroke-dashoffset="-239.95"/><circle cx="560" cy="110" r="44" fill="none" stroke="#F59E0B" stroke-width="22" stroke-dasharray="1.29 275.17" stroke-dashoffset="-275.17"/></g>
   <circle cx="560" cy="110" r="30" fill="#111827"/>
   <text class="sans" x="560" y="115" text-anchor="middle" font-size="12" font-weight="600" fill="#C4B5FD">Tech</text>
-  <g transform="translate(650,58)"><circle cx="5" cy="-5" r="5" fill="#A78BFA"/><text class="sans" x="18" y="0" font-size="14" fill="#C4B5FD">Kotlin</text><text class="sans" x="130" y="0" font-size="14" text-anchor="end" fill="#94A3B8">100.0%</text></g>
+  <g transform="translate(650,58)"><circle cx="5" cy="-5" r="5" fill="#A78BFA"/><text class="sans" x="18" y="0" font-size="14" fill="#C4B5FD">Kotlin</text><text class="sans" x="130" y="0" font-size="14" text-anchor="end" fill="#94A3B8">86.8%</text></g><g transform="translate(650,83)"><circle cx="5" cy="-5" r="5" fill="#60A5FA"/><text class="sans" x="18" y="0" font-size="14" fill="#C4B5FD">HTML</text><text class="sans" x="130" y="0" font-size="14" text-anchor="end" fill="#94A3B8">12.7%</text></g><g transform="translate(650,108)"><circle cx="5" cy="-5" r="5" fill="#F59E0B"/><text class="sans" x="18" y="0" font-size="14" fill="#C4B5FD">JavaScript</text><text class="sans" x="130" y="0" font-size="14" text-anchor="end" fill="#94A3B8">0.5%</text></g>
   <g transform="translate(940,64)">
     <text class="sans" font-size="26" font-weight="700" fill="#F8FAFC">2</text>
     <text class="sans" y="26" font-size="14" fill="#94A3B8">Stars</text>
